@@ -43,7 +43,7 @@
 const captions=['A little moment worth keeping','My favourite kind of company','Some things are worth keeping close','A smile I want to remember','A day made better by you','Just us, being us','One for the memory box','A little more happiness','My favourite person','A moment I would replay','Together is a lovely place','A memory to hold onto','The comfort of you','A little piece of us','Forever in my favourite memories'];
 const notes=[['The way you show up','That bus-stand hug is a memory I will keep close.'],['Your thoughtfulness','You notice little things, and those little things mean a lot.'],['The comfort of you','Even an ordinary conversation with you can make a day feel softer.'],['Your laughter','I hope I get to hear it in person a thousand more times.'],["Your little ways","The tiny habits and details that make you unmistakably you."],["How you care","You make affection feel gentle, thoughtful and real."],['Our silly moments','I love that we can be completely goofy together.'],['Your presence','Sometimes just knowing you're there is enough.'],['The memories we make','Every meeting gives me another moment to replay.'],["Simply you","No big reason. I'm just really glad it's you."]];
 const ng=document.getElementById('notesGrid');
-
+console.log("Notes container found:", ng);
 notes.forEach(([h,t])=>{
   const b=document.createElement('button');
   b.className='note';
